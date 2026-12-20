@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 50 20% 95%;
+    --foreground: 96 24% 23%;
+
+    --card: 50 15% 92%;
+    --card-foreground: 96 24% 23%;
+
+    --popover: 50 20% 95%;
+    --popover-foreground: 96 24% 23%;
+
+    --primary: 96 24% 23%;
+    --primary-foreground: 50 20% 95%;
+
+    --secondary: 50 15% 92%;
+    --secondary-foreground: 96 24% 23%;
+
+    --muted: 50 10% 88%;
+    --muted-foreground: 96 12% 45%;
+
+    --accent: 72 78% 55%;
+    --accent-foreground: 96 30% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 96 15% 85%;
+    --input: 96 15% 85%;
+    --ring: 96 24% 23%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 50 20% 95%;
+    --sidebar-foreground: 96 24% 23%;
+    --sidebar-primary: 96 24% 23%;
+    --sidebar-primary-foreground: 50 20% 95%;
+    --sidebar-accent: 72 78% 55%;
+    --sidebar-accent-foreground: 96 30% 10%;
+    --sidebar-border: 96 15% 85%;
+    --sidebar-ring: 96 24% 23%;
+
+    /* Custom tokens */
+    --surface: 50 15% 92%;
+    --lime: 72 78% 55%;
+    --olive: 96 24% 23%;
+    --cream: 50 20% 95%;
+  }
+
+  .dark {
+    --background: 220 20% 10%;
+    --foreground: 50 20% 92%;
+
+    --card: 220 18% 13%;
+    --card-foreground: 50 20% 92%;
+
+    --popover: 220 20% 10%;
+    --popover-foreground: 50 20% 92%;
+
+    --primary: 50 20% 92%;
+    --primary-foreground: 220 20% 10%;
+
+    --secondary: 220 15% 16%;
+    --secondary-foreground: 50 20% 92%;
+
+    --muted: 220 12% 20%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 72 78% 55%;
+    --accent-foreground: 220 30% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 20%;
+    --ring: 50 20% 92%;
+
+    --sidebar-background: 220 20% 10%;
+    --sidebar-foreground: 50 20% 92%;
+    --sidebar-primary: 50 20% 92%;
+    --sidebar-primary-foreground: 220 20% 10%;
+    --sidebar-accent: 72 78% 55%;
+    --sidebar-accent-foreground: 220 30% 8%;
+    --sidebar-border: 220 15% 20%;
+    --sidebar-ring: 50 20% 92%;
+
+    --surface: 220 18% 13%;
+    --lime: 72 78% 55%;
+    --olive: 50 20% 92%;
+    --cream: 220 20% 10%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Syne', sans-serif;
+    text-wrap: balance;
+  }
+}
+
+/* View Transition: circular reveal for theme toggle */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes float-reverse {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(10px) rotate(-2deg); }
+}
+
+.animate-marquee {
+  animation: marquee 50s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-reverse 50s linear infinite;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 7s ease-in-out infinite;
+}
+
+/* Mono label style */
+.font-mono-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 999px;
+}
