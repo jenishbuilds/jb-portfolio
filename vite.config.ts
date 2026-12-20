@@ -6,7 +6,7 @@ import { componentTagger } from "lovable-tagger";
 export default defineConfig(({ mode }) => ({
   base: "/jb-portfolio/",
   build: {
-    outDir: "docs",
+    outDir: "dist",
   },
   server: {
     host: "::",
