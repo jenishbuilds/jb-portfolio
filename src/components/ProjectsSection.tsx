@@ -7,7 +7,7 @@ const projects = [
   {
     title: "GetMails",
     category: "Product Design & Development",
-    image: "/images/getmails.webp",
+    image: `${import.meta.env.BASE_URL}/images/getmails.webp`,
     link: "https://www.getmails.io/",
     num: "01",
     comingSoon: false,
@@ -15,7 +15,7 @@ const projects = [
   {
     title: "GetKeywords",
     category: "Product Design & Development",
-    image: "/images/getkeywords.webp",
+    image: `${import.meta.env.BASE_URL}/images/getkeywords.webp`,
     link: "https://www.getkeywords.io/",
     num: "02",
     comingSoon: false,
@@ -23,7 +23,7 @@ const projects = [
   {
     title: "GetFeedy",
     category: "Product Design & Development",
-    image: "/images/getfeedy.webp",
+    image: `${import.meta.env.BASE_URL}/images/getfeedy.webp`,
     link: "#",
     num: "03",
     comingSoon: false,
@@ -31,7 +31,7 @@ const projects = [
   {
     title: "GetBotz",
     category: "Product Design & Development",
-    image: "/images/getbotz.webp",
+    image: `${import.meta.env.BASE_URL}/images/getbotz.webp`,
     link: "https://www.getbotz.io/",
     num: "04",
     comingSoon: false,
@@ -39,7 +39,7 @@ const projects = [
   {
     title: "Tarot Card Reading",
     category: "Web App & Experience",
-    image: "/images/arcana.webp",
+    image: `${import.meta.env.BASE_URL}/images/arcana.webp`,
     link: "#",
     num: "05",
     comingSoon: true,
