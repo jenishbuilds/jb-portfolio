@@ -102,14 +102,14 @@ const HeroSection = () => {
         </motion.div>
 
         <div className="mt-4">
-          <h1 className="font-display font-extrabold text-foreground leading-[0.9] tracking-[-0.04em] text-5xl sm:text-7xl md:text-8xl lg:text-[9rem]">
+          <h1 className="font-display font-extrabold text-foreground leading-[0.9] tracking-[-0.04em] text-[2.7rem] sm:text-7xl md:text-8xl lg:text-[9rem]">
             <AnimatedText text="Creative" />
             <br />
-            <AnimatedText text="Developer" />
-            <br />
             <span className="text-accent">
-              <AnimatedText text="& Designer" />
+              <AnimatedText text="Designer &" />
             </span>
+            <br />
+            <AnimatedText text="Developer" />
           </h1>
         </div>
 

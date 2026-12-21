@@ -6,12 +6,12 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "./pages/Index.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
-import { useDisableInspect } from "./hooks/useDisableInspect";
+// import { useDisableInspect } from "./hooks/useDisableInspect";
 
 const queryClient = new QueryClient();
 
 const App = () => {
-  useDisableInspect();
+  // useDisableInspect();
 
   return (
     <QueryClientProvider client={queryClient}>

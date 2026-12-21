@@ -37,7 +37,7 @@ const projects = [
     comingSoon: false,
   },
   {
-    title: "Tarot Card Reading",
+    title: "Arcana",
     category: "Web App & Experience",
     image: `${import.meta.env.BASE_URL}/images/arcana.webp`,
     link: "#",
@@ -188,17 +188,17 @@ const ProjectsSection = () => {
       className="py-24 md:py-32 px-6 md:px-12 lg:px-24 max-w-[1440px] mx-auto relative"
     >
       {/* Scroll stickers */}
-      <div className="absolute top-16 right-8 md:right-16 z-10 hidden md:block">
+      <div className="absolute top-16 right-8 md:right-16 z-10 block">
         <ScrollSticker variant="lime" rotate={6} direction="right">
           ✦ Latest Work
         </ScrollSticker>
       </div>
-      <div className="absolute top-1/3 left-4 md:left-8 z-10 hidden md:block">
+      <div className="absolute top-1/3 left-4 md:left-8 z-10 block">
         <ScrollSticker variant="glass" rotate={-4} direction="left">
           UI / UX
         </ScrollSticker>
       </div>
-      <div className="absolute bottom-24 right-12 md:right-24 z-10 hidden md:block">
+      <div className="absolute bottom-12 md:bottom-24 right-8 md:right-12 md:right-24 z-10 block">
         <ScrollSticker variant="dark" rotate={3} direction="right">
           ★ Top Rated
         </ScrollSticker>

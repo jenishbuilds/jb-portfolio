@@ -40,12 +40,12 @@ const AboutSection = () => {
   return (
     <section ref={sectionRef} id="about" className="py-24 md:py-32 px-6 md:px-12 lg:px-24 max-w-[1440px] mx-auto relative">
       {/* Scroll stickers */}
-      <div className="absolute top-12 right-8 md:right-20 z-10 hidden md:block">
+      <div className="absolute top-12 right-8 md:right-20 z-10 block">
         <ScrollSticker variant="lime" rotate={-6} direction="right">
           ● Open to Work
         </ScrollSticker>
       </div>
-      <div className="absolute bottom-20 left-6 md:left-12 z-10 hidden md:block">
+      <div className="absolute bottom-12 md:bottom-20 left-8 md:left-12 z-10 block">
         <ScrollSticker variant="outline" rotate={5} direction="left">
           Since 2019
         </ScrollSticker>
@@ -115,7 +115,7 @@ const AboutSection = () => {
                 <span className="absolute top-3 right-3 text-lg opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:rotate-12 group-hover:scale-125 text-accent">
                   {stat.symbol}
                 </span>
-                <span className="font-display font-extrabold text-5xl md:text-6xl text-foreground block">
+                <span className="font-display font-extrabold text-3xl md:text-6xl text-foreground block">
                   <AnimatedCounter target={stat.num} suffix={stat.suffix} />
                 </span>
                 <span className="font-mono text-xs tracking-wider uppercase text-muted-foreground mt-2 block">

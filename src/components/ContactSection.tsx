@@ -16,12 +16,12 @@ const ContactSection = () => {
   return (
     <section id="contact" className="py-24 md:py-32 px-6 md:px-12 lg:px-24 max-w-[1440px] mx-auto relative">
       {/* Scroll stickers */}
-      <div className="absolute top-8 right-6 md:right-16 z-10 hidden md:block">
+      <div className="absolute top-8 right-6 md:right-16 z-10 block">
         <ScrollSticker variant="lime" rotate={5} direction="right">
           ✉ Say Hello
         </ScrollSticker>
       </div>
-      <div className="absolute bottom-16 left-8 md:left-16 z-10 hidden md:block">
+      <div className="absolute bottom-16 left-8 md:left-16 z-10 block">
         <ScrollSticker variant="glass" rotate={-3} direction="left">
           24h Response
         </ScrollSticker>
@@ -59,7 +59,7 @@ const ContactSection = () => {
                 jenishbuilds@gmail.com
               </a>
             </MagneticWrapper>
-            <MagneticWrapper strength={0.15}>
+            {/*<MagneticWrapper strength={0.15}>
               <a
                 href="https://github.com/jenishbuilds"
                 target="_blank"
@@ -71,7 +71,7 @@ const ContactSection = () => {
                 </span>
                 GitHub
               </a>
-            </MagneticWrapper>
+            </MagneticWrapper>*/}
           </div>
         </motion.div>
 
@@ -126,7 +126,7 @@ const ContactSection = () => {
               whileTap={{ scale: 0.97 }}
               className="w-full mt-2 px-8 py-4 bg-foreground text-primary-foreground rounded-pill font-body font-medium hover:bg-accent hover:text-accent-foreground transition-colors duration-300 relative overflow-hidden group"
             >
-              <span className="relative z-10">Send Message ↗</span>
+              <span className="relative z-10">Send Message</span>
               <motion.span
                 className="absolute inset-0 bg-accent"
                 initial={{ x: "-100%" }}

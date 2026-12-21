@@ -31,7 +31,7 @@ const FooterSection = () => {
         </div>
         <div className="flex gap-6">
           {[
-            { label: "GitHub", href: "https://github.com/jenishbuilds" },
+            // { label: "GitHub", href: "https://github.com/jenishbuilds" },
             { label: "LinkedIn", href: "https://www.linkedin.com/in/jenishbhimbha" },
             // { label: "Twitter", href: "#" },
           ].map((link) => (
