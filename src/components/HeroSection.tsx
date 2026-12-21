@@ -97,7 +97,7 @@ const HeroSection = () => {
             ( Jenish Bhimbha )
           </p>
           <p className="font-mono text-xs tracking-[0.2em] uppercase text-muted-foreground mb-2">
-            @2025
+            @2026
           </p>
         </motion.div>
 

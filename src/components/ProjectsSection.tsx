@@ -5,11 +5,19 @@ import TextReveal from "./TextReveal";
 
 const projects = [
   {
+    title: "Arcana",
+    category: "Web App & Experience",
+    image: `${import.meta.env.BASE_URL}/images/arcana.webp`,
+    link: "#",
+    num: "01",
+    comingSoon: true,
+  },
+  {
     title: "GetMails",
     category: "Product Design & Development",
     image: `${import.meta.env.BASE_URL}/images/getmails.webp`,
     link: "https://www.getmails.io/",
-    num: "01",
+    num: "02",
     comingSoon: false,
   },
   {
@@ -17,7 +25,7 @@ const projects = [
     category: "Product Design & Development",
     image: `${import.meta.env.BASE_URL}/images/getkeywords.webp`,
     link: "https://www.getkeywords.io/",
-    num: "02",
+    num: "03",
     comingSoon: false,
   },
   {
@@ -25,7 +33,7 @@ const projects = [
     category: "Product Design & Development",
     image: `${import.meta.env.BASE_URL}/images/getfeedy.webp`,
     link: "#",
-    num: "03",
+    num: "04",
     comingSoon: false,
   },
   {
@@ -33,16 +41,8 @@ const projects = [
     category: "Product Design & Development",
     image: `${import.meta.env.BASE_URL}/images/getbotz.webp`,
     link: "https://www.getbotz.io/",
-    num: "04",
-    comingSoon: false,
-  },
-  {
-    title: "Arcana",
-    category: "Web App & Experience",
-    image: `${import.meta.env.BASE_URL}/images/arcana.webp`,
-    link: "#",
     num: "05",
-    comingSoon: true,
+    comingSoon: false,
   },
 ];
 
@@ -142,7 +142,7 @@ const ProjectCard = ({
               : "opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0"
           }`}
         >
-          <span className="font-display font-extrabold text-7xl text-background/20">
+          <span className="font-display font-extrabold text-7xl text-accent/80">
             {project.num}
           </span>
         </div>

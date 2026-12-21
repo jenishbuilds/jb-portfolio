@@ -35,7 +35,7 @@ const AboutSection = () => {
   });
   const y = useTransform(scrollYProgress, [0, 1], [40, -40]);
 
-  const tags = ["HTML5", "CSS3", "JavaScript", "jQuery", "Node.js", "React.js", "Wordpress", "Bootstrap5", "TailwindCSS", "Figma", "MySQL", "phpMyAdmin" ];
+  const tags = ["HTML5", "CSS3", "JavaScript", "jQuery", "Node.js", "React.js", "Wordpress", "Bootstrap5", "TailwindCSS", "Figma", "Canva", "MySQL", "phpMyAdmin" ];
 
   return (
     <section ref={sectionRef} id="about" className="py-24 md:py-32 px-6 md:px-12 lg:px-24 max-w-[1440px] mx-auto relative">
@@ -47,7 +47,7 @@ const AboutSection = () => {
       </div>
       <div className="absolute bottom-12 md:bottom-20 left-8 md:left-12 z-10 block">
         <ScrollSticker variant="outline" rotate={5} direction="left">
-          Since 2019
+          Since 2022
         </ScrollSticker>
       </div>
 

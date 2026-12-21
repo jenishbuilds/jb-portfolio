@@ -10,7 +10,7 @@ const FooterSection = () => {
   return (
     <footer className="relative overflow-hidden">
       {/* Back to top sticker */}
-      <div className="absolute top-4 right-12 z-10 hidden md:block cursor-pointer" onClick={scrollToTop}>
+      <div className="absolute top-2/3 right-4 md:top-28 md:right-12 z-10 block cursor-pointer" onClick={scrollToTop}>
         <ScrollSticker variant="lime" rotate={-4} direction="bottom">
           ↑ Back to Top
         </ScrollSticker>
@@ -23,7 +23,7 @@ const FooterSection = () => {
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="font-display font-bold text-lg text-foreground"
+            className="font-display font-bold text-lg text-center md:text-left text-foreground"
           >
             JB.
           </motion.p>
@@ -47,7 +47,7 @@ const FooterSection = () => {
             </MagneticWrapper>
           ))}
         </div>
-        <p className="font-mono text-xs tracking-wider uppercase text-muted-foreground">@2025</p>
+        <p className="font-mono text-xs tracking-wider uppercase text-muted-foreground">@2026</p>
       </div>
 
       {/* Giant scrolling name */}
