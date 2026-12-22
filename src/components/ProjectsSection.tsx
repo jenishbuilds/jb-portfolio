@@ -32,7 +32,7 @@ const projects = [
     title: "GetFeedy",
     category: "Product Design & Development",
     image: `${import.meta.env.BASE_URL}/images/getfeedy.webp`,
-    link: "#",
+    // link: "#",
     num: "04",
     comingSoon: false,
   },

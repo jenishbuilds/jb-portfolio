@@ -6,7 +6,11 @@ const skills = [
 
 const MarqueeRow = ({ reverse = false }: { reverse?: boolean }) => (
   <div className="flex overflow-hidden py-5 border-y border-border group">
-    <div className={`flex shrink-0 gap-4 items-center ${reverse ? "animate-marquee-reverse" : "animate-marquee"} group-hover:[animation-duration:60s]`}>
+    <div
+      className={`flex shrink-0 gap-4 items-center ${
+        reverse ? "animate-marquee-reverse" : "animate-marquee"
+      } group-hover:[animation-duration:35s]`}
+    >
       {[...skills, ...skills].map((skill, i) => (
         <span key={i} className="flex items-center gap-4">
           <span className="font-display font-bold text-2xl md:text-4xl lg:text-5xl whitespace-nowrap text-foreground/80 hover:text-accent transition-colors duration-300 cursor-default">

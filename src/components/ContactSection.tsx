@@ -71,12 +71,12 @@ const ContactSection = () => {
       className="py-24 md:py-32 px-6 md:px-12 lg:px-24 max-w-[1440px] mx-auto relative"
     >
       {/* Scroll stickers */}
-      <div className="absolute top-8 right-6 md:right-16 z-30 pointer-events-none">
+      <div className="absolute top-8 right-6 md:right-16 z-30">
         <ScrollSticker variant="lime" rotate={5} direction="right">
           ✉ Say Hello
         </ScrollSticker>
       </div>
-      <div className="absolute bottom-16 left-8 md:left-16 z-30 pointer-events-none">
+      <div className="absolute bottom-16 left-8 md:left-16 z-30">
         <ScrollSticker variant="glass" rotate={-3} direction="left">
           24h Response
         </ScrollSticker>

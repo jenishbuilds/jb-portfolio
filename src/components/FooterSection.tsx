@@ -52,13 +52,13 @@ const FooterSection = () => {
 
       {/* Giant scrolling name */}
       <div className="overflow-hidden py-4 border-t border-border">
-        <div className="flex shrink-0 animate-marquee">
+        <div className="flex w-max animate-marquee" style={{ animationDuration: "100s" }}>
           {[...Array(4)].map((_, i) => (
             <span
               key={i}
               className="font-display font-extrabold text-[8vw] whitespace-nowrap text-foreground/[0.04] mx-4 select-none"
             >
-              JENISH BHIMBHA — CREATIVE DEVELOPER &nbsp;&nbsp;&nbsp;
+              JENISH BHIMBHA — CREATIVE DESIGNER & DEVELOPER &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
             </span>
           ))}
         </div>
